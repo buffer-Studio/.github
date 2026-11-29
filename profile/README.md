@@ -4,7 +4,7 @@ An independent "fictional" studio run by [**@bufferwise**](https://github.com/bu
 
 ## Featured Project
 
-- [**Sleek**](https://github.com/buffer-Studio/sleek): A high-throughput [Discord](https://discord.gg/26MMXRHgZB) ~~and [Fluxer](https://fluxer.gg/KM6T6YWX)~~ security and community utility platform built for large-scale servers.
+- [**Sleek**]([https://github.com/buffer-Studio/sleek](https://discord.com/oauth2/authorize?client_id=837526439645413389&permissions=8&integration_type=0&scope=bot+applications.commands)): A high-throughput [Discord](https://discord.gg/26MMXRHgZB) security and community utility platform built for large-scale servers.
 
 ## Core Focus
 - Systems and backend development in Rust, Go, and C/C++.
